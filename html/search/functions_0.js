@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['mp_5fcalibrate_0',['mp_Calibrate',['../group__medi__pharos_calibration.html#gad6d9e827342970171a4d9f14ab4857a4',1,'medi_pharos.h']]],
+  ['mp_5fdisable_1',['mp_Disable',['../group__medi__pharos_methods.html#ga9a2e11bb3ba735fbcf59da0ea65e772b',1,'medi_pharos.h']]],
+  ['mp_5fenable_2',['mp_Enable',['../group__medi__pharos_methods.html#ga9a9ddb266f36495c55c06e616e660283',1,'medi_pharos.h']]],
+  ['mp_5ferrorstring_3',['mp_ErrorString',['../group__medi__pharos_error.html#gabd0d1ee8a384293ab143c81d14538b13',1,'medi_pharos.h']]],
+  ['mp_5fgetcalibrationcvimage_4',['mp_GetCalibrationCvImage',['../group__medi__pharos_calibration.html#ga6510dd5d57201635303ea51976aaa353',1,'medi_pharos.h']]],
+  ['mp_5fgetcamerainfo_5',['mp_GetCameraInfo',['../group__medi__pharos_methods.html#gae73cfc80cd7ac22756717f08fc6d1d66',1,'medi_pharos.h']]],
+  ['mp_5fgetcvimage_6',['mp_GetCvImage',['../group__medi__pharos_stream.html#ga2918a0c413eaac6e90468b246cd5f0a5',1,'medi_pharos.h']]],
+  ['mp_5fgeterror_7',['mp_GetError',['../group__medi__pharos_error.html#ga385c6a32b300dea78692b76924646252',1,'medi_pharos.h']]],
+  ['mp_5fgetframerate_8',['mp_GetFrameRate',['../group__medi__pharos_stream.html#ga55cd248bdf7b9a70884a46c4749f7470',1,'medi_pharos.h']]],
+  ['mp_5fgetserialnumber_9',['mp_GetSerialNumber',['../group__medi__pharos_methods.html#ga985177f8e9619018627324558c7ea971',1,'medi_pharos.h']]],
+  ['mp_5fgetstatus_10',['mp_GetStatus',['../group__medi__pharos_methods.html#gaf1ab4c4ee669d562a76a96d5493d72e4',1,'medi_pharos.h']]],
+  ['mp_5fgettrackerdistance_11',['mp_GetTrackerDistance',['../group__medi__pharos_methods.html#ga4e57886f801a9461f832bef09fb0dee5',1,'medi_pharos.h']]],
+  ['mp_5fgettrackinginfo_12',['mp_GetTrackingInfo',['../group__medi__pharos_methods.html#ga4453d54fc56f70864404beabbc4776cf',1,'medi_pharos.h']]],
+  ['mp_5fgettrackingmarker_13',['mp_GetTrackingMarker',['../group__medi__pharos_methods.html#ga067d333461f75d808af8316f3f05dc84',1,'medi_pharos.h']]],
+  ['mp_5fgettransform_14',['mp_GetTransform',['../group__medi__pharos_methods.html#ga59d7dec46168f1c83ae1b1f929b6f2d3',1,'medi_pharos.h']]],
+  ['mp_5finitialize_15',['mp_Initialize',['../group__medi__pharos_methods.html#gad4031d2db4529a38dc9fc4051bd1c0d0',1,'medi_pharos.h']]],
+  ['mp_5flink_16',['mp_Link',['../group__medi__pharos_methods.html#gaf9c97352bef84c7d25573ee658dd45a2',1,'medi_pharos.h']]],
+  ['mp_5fsetcalibrationmode_17',['mp_SetCalibrationMode',['../group__medi__pharos_calibration.html#gac139537320440ea73cab9227899dce94',1,'medi_pharos.h']]],
+  ['mp_5fsetdetectmarker_18',['mp_SetDetectMarker',['../group__medi__pharos_methods.html#ga645a45b36b9f72b66a50e2495a0551fa',1,'medi_pharos.h']]],
+  ['mp_5fstart_19',['mp_Start',['../group__medi__pharos_methods.html#ga50f99b36ad02fc1da433d515cd71ab20',1,'medi_pharos.h']]],
+  ['mp_5fstop_20',['mp_Stop',['../group__medi__pharos_methods.html#ga9cf99b9c2aaf6018ac13f8557ead5a7a',1,'medi_pharos.h']]],
+  ['mp_5funlink_21',['mp_Unlink',['../group__medi__pharos_methods.html#gad12993069c3bda8c393a45db2ba8ee30',1,'medi_pharos.h']]]
+];
